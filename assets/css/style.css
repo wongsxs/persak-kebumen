@@ -1,0 +1,436 @@
+:root {
+  --primary: #c00000;
+  --dark: #111;
+  --dark-light: #1c1c1c;
+  --light: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--dark);
+  color: var(--light);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background: #000;
+  padding: 10px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO IMAGE */
+.logo img {
+  height: 65px;
+  display: block;
+}
+
+/* NAV MENU */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: var(--light);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+              url('../images/hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 90px; /* supaya tidak ketutup navbar */
+}
+
+.hero-content h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 65px;
+  color: var(--primary);
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(192,0,0,0.6);
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* ================= NEXT MATCH ================= */
+
+.next-match {
+  padding: 100px 0;
+  background: #111;
+  text-align: center;
+}
+
+.next-match h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: var(--primary);
+}
+
+.match-card {
+  background: #1c1c1c;
+  padding: 40px;
+  border-radius: 15px;
+  display: inline-block;
+  min-width: 600px;
+}
+
+.match-teams {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.match-teams h4 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.vs {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.match-date {
+  margin-top: 20px;
+  font-size: 16px;
+  opacity: 0.8;
+}
+.team-box img {
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.team-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#countdown {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+
+
+/* ================= FOOTER ================= */
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  .hero-content h2 {
+    font-size: 50px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+
+  .match-card {
+    min-width: auto;
+    width: 100%;
+  }
+
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .logo img {
+    height: 55px;
+  }
+
+  /* HERO */
+  .hero {
+    height: 90vh;
+    padding-top: 120px;
+  }
+
+  .hero-content h2 {
+    font-size: 38px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  /* MATCH CARD */
+  .match-card {
+    padding: 25px;
+  }
+
+  .match-teams {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .match-teams h4 {
+    font-size: 18px;
+  }
+
+  .vs {
+    font-size: 22px;
+  }
+
+  .team-box img {
+    height: 50px;
+  }
+
+  #countdown {
+    font-size: 16px;
+  }
+
+}
+
+
+/* Extra small devices */
+@media (max-width: 480px) {
+
+  .hero-content h2 {
+    font-size: 30px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .next-match h3 {
+    font-size: 26px;
+  }
+
+}
+/* ================= MOBILE NAVBAR FIX ================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 8px 0;
+  }
+
+  .navbar .container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .logo img {
+    height: 45px; /* logo diperkecil */
+  }
+
+  nav ul {
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  nav ul li a {
+    padding: 4px 6px;
+  }
+
+  /* HERO FIX */
+  .hero {
+    padding-top: 140px; /* supaya hero turun pas */
+  }
+
+}
+/* ================= HAMBURGER MODERN ================= */
+
+.menu-toggle {
+  display: none;
+  width: 30px;
+  height: 22px;
+  position: relative;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: white;
+  left: 0;
+  transition: 0.3s;
+}
+
+.menu-toggle span:nth-child(1) {
+  top: 0;
+}
+
+.menu-toggle span:nth-child(2) {
+  top: 9px;
+}
+
+.menu-toggle span:nth-child(3) {
+  bottom: 0;
+}
+
+/* Animasi jadi X */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg);
+  top: 9px;
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg);
+  bottom: 10px;
+}
+
+
+/* MOBILE MODE */
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #000;
+    flex-direction: column;
+    text-align: center;
+
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+
+  nav ul.active {
+    max-height: 400px; /* tinggi maksimal menu */
+    padding: 20px 0;
+  }
+
+  nav ul li {
+    margin: 12px 0;
+  }
+
+}
+
+/*news*/ 
+
+.home-news {
+  padding: 100px 0;
+  background: #0d0d0d;
+  text-align: center;
+}
+
+.home-news h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #c00000;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.news-card {
+  background: #1c1c1c;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.news-card:hover {
+  transform: translateY(-6px);
+}
+
+.news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.news-card .content {
+  padding: 15px;
+}
+
+.news-card h4 {
+  color: #c00000;
+  margin-bottom: 8px;
+}
+
+.see-all {
+  margin-top: 30px;
+}
+
+.see-all a {
+  text-decoration: none;
+  color: white;
+  background: #c00000;
+  padding: 10px 20px;
+  border-radius: 6px;
+}

@@ -1,0 +1,96 @@
+.team-section {
+  padding: 120px 0 100px;
+  background: #111;
+  text-align: center;
+}
+
+.team-section h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #c00000;
+}
+
+/* FOTO FULL SQUAD */
+.team-photo img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 50px;
+}
+
+/* DAFTAR PEMAIN */
+.player-list h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #fff;
+}
+
+.player-list ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: auto;
+}
+
+.player-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .team-section h2 {
+    font-size: 28px;
+  }
+
+  .team-photo img {
+    max-height: 300px;
+  }
+
+  .player-list li {
+    font-size: 14px;
+  }
+
+}
+.player-list h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #c00000;
+  font-size: 22px;
+}
+
+.player-list ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.player-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.number {
+  background: #c00000;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  min-width: 35px;
+  text-align: center;
+}
+
+.source {
+  margin-top: 40px;
+  font-size: 12px;
+  opacity: 0.6;
+}
